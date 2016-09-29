@@ -1,4 +1,5 @@
 ## Download links
+- [[**OFFICIAL**] uksm-0.1.2.5 for kernel 4.0.x](https://github.com/xming/linux/commit/52a9fe0847a551f62d483579be943b98c4ac0858.patch)
 - [[**OFFICIAL**] uksm-0.1.2.5 for kernel 4.1.x](https://github.com/xming/linux/commit/e1fe6a8f7377d62c2e61fd5ce0c389bc593fc050.patch)
 - [[**OFFICIAL**] uksm-0.1.2.5 for kernel 4.2.x](https://github.com/xming/linux/commit/e7f561c916c6e387441bd69174ca4eaaaa332cae.patch)
 - [[**OFFICIAL**] uksm-0.1.2.5 for kernel 4.3.x](https://github.com/xming/linux/commit/dfc465cd7ca7e593b3b52e16aa53c38f8ad529de.patch)
